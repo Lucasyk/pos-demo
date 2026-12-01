@@ -217,4 +217,9 @@ $("export").onclick = () => {
 	a.click();
 	setTimeout(() => URL.revokeObjectURL(url), 1000);
 };
+$("printBtn").onclick = () => {
+	$("printReceipt").textContent = $("receipt").textContent;
+	receiptDialog.close();
+	window.print();
+};
 render();
