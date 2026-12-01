@@ -180,20 +180,54 @@
 				}
 			}
 			@media print {
-				body > *:not(#receiptDialog) {
-					display: none !important;
-				}
-				#receiptDialog {
-					position: static;
-					width: 100%;
-					max-height: none;
-					box-shadow: none;
-				}
-				#receiptDialog button,
-				#receiptDialog h2 {
-					display: none;
-				}
-				.receipt {
-					background: white;
-				}
-			}
+    html,
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+        background: white !important;
+    }
+
+    body > *:not(#receiptDialog) {
+        display: none !important;
+    }
+
+    #receiptDialog {
+        position: static !important;
+        inset: auto !important;
+        width: 100% !important;
+        max-width: none !important;
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    #receiptDialog::backdrop {
+        display: none !important;
+    }
+
+    #receiptDialog button,
+    #receiptDialog h2 {
+        display: none !important;
+    }
+
+    .receipt {
+        width: 100%;
+        margin: 0;
+        padding: 8px;
+        overflow: visible;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        background: white;
+        color: black;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+}
