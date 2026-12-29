@@ -10,6 +10,8 @@ const products = [
 	{ id: 9, name: "ウベチーズパンデサル", price: 200, cat: "パン" },
 	{ id: 10, name: "ウベバスクチーズケーキ", price: 500, cat: "デザート" },
 	{ id: 11, name: "イェマケーキ", price: 600, cat: "デザート" },
+	{ id: 12, name: "ビビンカ", price: 350, cat: "パン" },
+	{id:13, name:"（イートイン）イェマケーキ", price: 500, cat:"デザート"},
 ];
 const $ = (id) => document.getElementById(id),
 	yen = (n) =>
